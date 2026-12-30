@@ -6,9 +6,9 @@ Vault is a Windows program and an Android app. You scan one QR code, and your ph
 laptop. The files stay on the laptop, and nobody in between can read them.
 
 <p align="center">
-  <a href="video/Vault-promo-light.mp4"><img src="pictures/video.jpg" width="92%" alt="Play the video about Vault, 66 seconds"></a>
+  <a href="https://github.com/jaisuryakunchala/vault/raw/main/video/Vault-promo.mp4"><img src="pictures/video.jpg" width="92%" alt="Download the video about Vault, 66 seconds"></a>
 </p>
-<p align="center"><a href="video/Vault-promo-light.mp4"><b>Watch the video</b></a> (66 seconds), or <a href="video/Vault-promo.mp4?raw=true">download it in full quality</a> (37 MB)</p>
+<p align="center"><a href="https://github.com/jaisuryakunchala/vault/raw/main/video/Vault-promo.mp4"><b>Download the video</b></a> (66 seconds, 37 MB)</p>
 
 <p align="center">
   <img src="pictures/phone-home.png" width="30%" alt="Home page of the phone app with icons for Desktop, Downloads, Documents, Pictures, Videos, Music, Screenshots and Recycle Bin">
