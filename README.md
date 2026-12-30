@@ -99,10 +99,10 @@ flowchart LR
 
 ## The code
 
-The source code is not published here, only this description. Whoever receives a copy gets it under the MIT licence.
+The source code is not published here, only this description.
 
 **Employers and reviewers:** I am happy to give a demo, walk through the design, or show the code on request.
 
 **Jai Surya Kunchala** · suryakunchala0505@gmail.com · [github.com/jaisuryakunchala](https://github.com/jaisuryakunchala)
 
-Copyright © 2026 Jai Surya Kunchala. Released under the [MIT licence](LICENSE).
+Copyright © 2026 Jai Surya Kunchala. All rights reserved. Vault may not be copied, passed on, changed or sold without written permission: see the [licence](LICENSE).
